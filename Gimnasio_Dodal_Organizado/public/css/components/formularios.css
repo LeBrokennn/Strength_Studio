@@ -1,0 +1,8 @@
+/* Formularios y panel admin */
+input,select,textarea{background:#fff;color:var(--tx);border:1px solid #c9d2d2;border-radius:10px;padding:.7rem .8rem;font:inherit;width:100%}
+input:focus,select:focus{outline:2px solid #12635f55;border-color:var(--brand)}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.7rem;margin-bottom:1rem;align-items:end}
+label{display:grid;gap:.2rem;color:var(--mut);font-size:.85rem}
+.row{display:flex;justify-content:space-between;gap:.5rem;background:#fff;border:1px solid var(--line);padding:.7rem 1rem;border-radius:10px;margin-bottom:.4rem;align-items:center;flex-wrap:wrap}
+.slots{margin:.5rem 0}
+#login,#app{max-width:900px;margin:2rem auto;padding:0 1.2rem}

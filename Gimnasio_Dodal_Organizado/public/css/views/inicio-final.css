@@ -1,0 +1,9 @@
+.tz{padding:1.5rem;text-decoration:none;gap:.3rem;position:relative}
+.go{position:absolute;right:1.3rem;top:1.5rem;color:#8b9697;transition:.25s}
+.tz:hover .go{color:var(--brand);transform:translateX(4px)}
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2.2rem;margin-top:1.8rem}
+.why p{margin-top:.3rem}
+.cta-band{background:url(../../img/topo.svg) center/cover no-repeat,var(--ink);color:#fff;padding:3.2rem 0}
+.cta-band .wrap{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.cta-band h2{color:#fff;margin:0}
+.cta-band .mut{color:#b0b8b9}

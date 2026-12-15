@@ -1,4 +1,15 @@
-/* Estilos exclusivos de la pestaña TIENDA.
-   Usa #tienda como prefijo para evitar afectar otras páginas.
-   Ejemplo: #tienda .card { border-color: var(--ac); }
-*/
+.trust{display:flex;gap:.6rem 2rem;flex-wrap:wrap;color:var(--mut);font-size:.9rem;padding-bottom:.3rem}
+.trust span{display:inline-flex;align-items:center;gap:.5rem}
+.trust [data-i]{color:var(--brand)}
+.pi{position:relative;background:#e8ecec;cursor:pointer;overflow:hidden}
+.pi img{aspect-ratio:1;width:100%;object-fit:cover;transition:transform .4s}
+.prod:hover .pi img{transform:scale(1.04)}
+.bd{position:absolute;left:.8rem;top:.8rem;font:600 .72rem var(--f);font-style:normal;background:#fff;color:var(--brand);padding:.2rem .7rem;border-radius:99px}
+.bd.low{color:var(--warn)}
+.bd.out{color:var(--bad)}
+.prod h3{font-size:1rem}
+.prod .mut{font-size:.88rem}
+.pf{display:flex;justify-content:space-between;align-items:baseline;margin-top:.3rem}
+.price{font:700 1.3rem var(--fd)}
+.bar{display:none}
+.prod .btn{margin-top:.6rem}

@@ -1,0 +1,11 @@
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;background:var(--brand);color:#fff;border:1px solid var(--brand);border-radius:10px;padding:.7rem 1.25rem;font:600 .95rem var(--f);cursor:pointer;text-decoration:none;transition:background .2s,border-color .2s,transform .15s}
+.btn:hover{background:var(--brand2)}
+.btn:active{transform:scale(.98)}
+.btn.sec{background:#fff;color:var(--tx);border-color:#cdd5d5}
+.btn.sec:hover{border-color:var(--brand);color:var(--brand)}
+.btn.lime{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.btn.lime:hover{background:#bddfc4}
+.btn.ghost{background:transparent;color:#fff;border-color:#ffffff44}
+.btn.ghost:hover{background:#ffffff14}
+.btn.off{opacity:.45;pointer-events:none}

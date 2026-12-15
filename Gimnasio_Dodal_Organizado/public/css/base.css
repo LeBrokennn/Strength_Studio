@@ -1,0 +1,18 @@
+:root{--ink:#232324;--ink2:#303031;--paper:#f2f4f4;--line:#dde2e2;--tx:#1c2324;--mut:#5b6667;--brand:#12635f;--brand2:#0d4a47;--lime:#a1d1ac;--tint:#e7f0f0;--warn:#a86a08;--bad:#b42318;--r:14px;--f:"Figtree",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--fd:"Sora","Figtree",ui-sans-serif,system-ui,sans-serif;--sh:0 20px 50px #23232433}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 var(--f);background:var(--paper);color:var(--tx);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{max-width:100%;display:block}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid #15716c;outline-offset:2px}
+h1,h2,h3{font-family:var(--fd);letter-spacing:-.02em;line-height:1.15}
+h1{font-size:clamp(2.3rem,5.6vw,4rem);font-weight:700;color:#fff}
+h2{font-size:clamp(1.6rem,3.4vw,2.2rem);font-weight:700;margin-bottom:.5rem}
+h3{font-size:1.08rem;font-weight:600}
+.mut{color:var(--mut);font-size:.95rem}
+[data-i] svg{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.wrap{max-width:1160px;margin:auto;padding:0 5%}
+.sec{padding:3.5rem 0}
+.sec.alt{background:#fff;border-block:1px solid var(--line)}
+.sp{margin-top:3rem}

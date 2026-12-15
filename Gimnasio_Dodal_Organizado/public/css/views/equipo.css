@@ -1,4 +1,6 @@
-/* Estilos exclusivos de la pestaña EQUIPO.
-   Usa #equipo como prefijo para evitar afectar otras páginas.
-   Ejemplo: #equipo .card { border-color: var(--ac); }
-*/
+/* Equipo y tienda */
+.pro{cursor:pointer}
+.pro img{aspect-ratio:4/5;object-fit:cover;width:100%;transition:transform .4s}
+.pro:hover img{transform:scale(1.03)}
+.role{color:var(--brand);font-weight:600;font-size:.84rem;line-height:1.4}
+.more{margin-top:auto;color:var(--brand);font-weight:600;font-size:.9rem;padding-top:.5rem}

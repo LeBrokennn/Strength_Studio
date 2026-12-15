@@ -1,0 +1,33 @@
+/* Chat de WhatsApp */
+.wab{position:fixed;right:1.1rem;bottom:1.1rem;z-index:30;display:flex;flex-direction:column;align-items:flex-end;gap:.8rem}
+.fab{position:relative;width:58px;height:58px;border-radius:50%;border:0;background:#25d366;color:#fff;cursor:pointer;box-shadow:0 8px 24px #23232455;display:grid;place-items:center;transition:transform .2s}
+.fab:hover{transform:scale(1.06)}
+.fab svg{width:28px;height:28px}
+.hint{position:absolute;right:70px;top:15px;background:#fff;color:var(--tx);padding:.4rem .9rem;border-radius:10px;font-size:.85rem;font-weight:500;white-space:nowrap;opacity:0;translate:8px 0;transition:.4s;pointer-events:none;box-shadow:0 6px 20px #23232433}
+.hint.show{opacity:1;translate:0}
+.wp{width:min(360px,calc(100vw - 2.2rem));background:#fff;border-radius:18px;overflow:hidden;display:none;flex-direction:column;box-shadow:var(--sh);border:1px solid var(--line)}
+.wp.open{display:flex;animation:pp .3s}
+.wh{display:flex;gap:.8rem;align-items:center;background:var(--ink);color:#fff;padding:.9rem 1rem}
+.wh .av{background:var(--lime);color:var(--ink)}
+.wh b{font-family:var(--fd);font-size:.98rem}
+.wh small{display:flex;align-items:center;gap:.4rem;color:#b0b8b9;font-size:.76rem}
+.wh small:before{content:"";width:7px;height:7px;border-radius:50%;background:#7f8a8b}
+.wh small.on:before{background:#25d366}
+.wh button{margin-left:auto;background:none;border:0;color:#fff;cursor:pointer;opacity:.8;display:grid}
+.wc{padding:1rem;display:flex;flex-direction:column;gap:.5rem;height:230px;overflow:auto;background:#ece7df}
+.m{max-width:84%;padding:.45rem .7rem .3rem;border-radius:10px;font-size:.92rem;line-height:1.4;box-shadow:0 1px 1px #0002;animation:pp .25s;display:flex;gap:.7rem;align-items:flex-end;flex-wrap:wrap}
+.m time{font-size:.66rem;color:#667781;margin-left:auto}
+.m.bot{background:#fff;border-top-left-radius:2px}
+.m.me{background:#d9fdd3;align-self:flex-end;border-top-right-radius:2px}
+.dots i{display:inline-block;width:6px;height:6px;margin:3px 2px;border-radius:50%;background:#8b9697;animation:bl 1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}
+.dots i:nth-child(3){animation-delay:.3s}
+@keyframes bl{50%{transform:translateY(-4px)}}
+.wq{display:flex;flex-wrap:wrap;gap:.4rem;padding:.7rem 1rem;background:#fff;border-top:1px solid var(--line)}
+.wq:empty{display:none}
+.wq button{background:#fff;border:1px solid #25d36699;color:#0b6b3a;border-radius:99px;padding:.3rem .85rem;font:500 .82rem var(--f);cursor:pointer}
+.wq button:hover{background:#25d366;color:#fff}
+#wf{display:flex;gap:.5rem;padding:.6rem .8rem;border-top:1px solid var(--line);margin:0;background:#f6f7f5;align-items:center}
+#wf input{border-radius:99px}
+.send{width:40px;height:40px;flex:none;border-radius:50%;border:0;background:#25d366;color:#fff;cursor:pointer;display:grid;place-items:center}
+.send svg{width:18px;height:18px}

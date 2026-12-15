@@ -1,4 +1,20 @@
-/* Estilos exclusivos de la pestaña INICIO.
-   Usa #inicio como prefijo para evitar afectar otras páginas.
-   Ejemplo: #inicio .card { border-color: var(--ac); }
-*/
+/* Inicio */
+.hero{background:url(../../img/topo.svg) center/cover no-repeat,linear-gradient(135deg,var(--ink) 30%,var(--ink2));color:#fff;padding:4.5rem 0 4.2rem}
+.hg{display:grid;grid-template-columns:1.2fr .8fr;gap:3.5rem;align-items:center}
+.lead{color:#bcc4c5;font-size:1.12rem;max-width:500px;margin:1.2rem 0 1.8rem}
+.cta{display:flex;gap:.7rem;flex-wrap:wrap}
+.today{background:#ffffff0f;border:1px solid #ffffff1f;border-radius:18px;padding:1.4rem 1.5rem}
+.th{display:flex;justify-content:space-between;align-items:center;margin-bottom:.6rem;font:600 1.05rem var(--fd)}
+.pill{font:600 .72rem var(--f);padding:.2rem .7rem;border-radius:99px;background:#ffffff18;color:#d6dcdc}
+.pill.on{background:#a1d1ac26;color:var(--lime)}
+.pill.on:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--lime);margin-right:.4rem;vertical-align:1px}
+.tr{display:grid;grid-template-columns:58px 1fr;gap:.8rem;padding:.75rem 0;border-top:1px solid #ffffff17}
+.tr b{color:var(--lime);font-variant-numeric:tabular-nums}
+.tr small{display:block;color:#9ba4a5}
+.today .mut{color:#9ba4a5;padding:.6rem 0}
+.today .more{display:inline-flex;gap:.4rem;align-items:center;margin-top:.7rem;color:var(--lime);font-weight:600;text-decoration:none;font-size:.92rem}
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.facts div{padding:1.4rem 1rem;color:var(--mut);font-size:.92rem}
+.facts div+div{border-left:1px solid var(--line)}
+.facts b{display:block;color:var(--brand);font:700 1.9rem var(--fd)}

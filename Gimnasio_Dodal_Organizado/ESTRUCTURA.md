@@ -15,8 +15,11 @@
 - `public/views/comunidad.html`: Comunidad y contacto.
 
 ## Estilos
-- `public/css/styles.css`: estilos globales originales, mantenidos para conservar la apariencia.
-- `public/css/views/<seccion>.css`: estilos personalizados de cada pestaña. Prefija los selectores con `#seccion`.
+- `public/css/styles.css`: punto de entrada que importa los módulos en el orden original.
+- `public/css/views/<seccion>.css`: estilos originales de cada pestaña. Inicio tiene un segundo archivo `inicio-final.css` para conservar el orden de cascada.
+- `public/css/components/`: navegación, botones, tarjetas, formularios, modales, pie y WhatsApp.
+- `public/css/base.css`: variables y estilos globales.
+- `public/css/responsive.css`: reglas adaptables y accesibilidad.
 
 ## JavaScript
 - `public/js/modulos/base.js`: variables y utilidades compartidas.

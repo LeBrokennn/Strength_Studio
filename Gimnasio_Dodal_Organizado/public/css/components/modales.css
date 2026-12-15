@@ -1,0 +1,18 @@
+/* Ventana (carrito, reservas, perfiles) */
+#sheet{position:fixed;inset:0;background:#232324b3;backdrop-filter:blur(4px);z-index:40;display:none;place-items:center;padding:1rem}
+#sheet.open{display:grid;animation:in .2s}
+.sb{position:relative;background:#fff;border-radius:20px;padding:1.6rem;width:min(460px,100%);max-height:90vh;overflow:auto;animation:pp .3s;box-shadow:var(--sh)}
+.sb h3{font-size:1.25rem;margin-bottom:.3rem}
+.sb h4{margin-top:1rem;color:var(--brand);font-size:.85rem}
+.x{position:absolute;right:.9rem;top:.9rem;background:var(--paper);border:0;color:var(--tx);width:32px;height:32px;border-radius:50%;cursor:pointer;z-index:1}
+.tph{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;margin-bottom:1rem}
+.line{display:grid;grid-template-columns:1fr auto auto;gap:.8rem;align-items:center;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;gap:.6rem;align-items:center}
+.qty button{width:28px;height:28px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer}
+.tot{display:flex;justify-content:space-between;margin:1rem 0 .3rem;font-size:1.1rem}
+.tot b{color:var(--brand)}
+.sb form{grid-template-columns:1fr;margin:1rem 0 0}
+.ok{text-align:center;display:grid;gap:.8rem;justify-items:center}
+.check{width:60px;height:60px;border-radius:50%;background:var(--tint);color:var(--brand);font-size:1.8rem;display:grid;place-items:center}
+#toasts{position:fixed;left:50%;bottom:1.2rem;translate:-50% 0;z-index:70;display:grid;gap:.5rem}
+.toast{background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:10px;animation:pp .25s;font-weight:500;font-size:.92rem}

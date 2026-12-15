@@ -1,0 +1,7 @@
+/* Pie */
+footer{background:url(../../img/topo.svg) center/cover no-repeat,var(--ink);color:#a3acad;padding:3rem 0 1.5rem;font-size:.92rem}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer b{display:block;color:#fff;font-family:var(--fd);margin-bottom:.5rem}
+footer a{display:block;text-decoration:none;padding:.15rem 0}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid #ffffff17;margin-top:2rem;padding-top:1.2rem;font-size:.82rem}

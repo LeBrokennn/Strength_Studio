@@ -1,4 +1,11 @@
-/* Estilos exclusivos de la pestaña COMUNIDAD.
-   Usa #comunidad como prefijo para evitar afectar otras páginas.
-   Ejemplo: #comunidad .card { border-color: var(--ac); }
-*/
+/* Comunidad */
+.t p{font-size:1rem}
+.stars{color:#d49a16;letter-spacing:.12em}
+.who{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.6rem}
+.who small{display:block;color:var(--mut)}
+.av{width:38px;height:38px;border-radius:50%;background:var(--tint);color:var(--brand);display:grid;place-items:center;font:700 .85rem var(--fd);flex:none}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem;margin-top:1.4rem}
+.info .card{padding:1.5rem;gap:.5rem}
+.hrs{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1.2rem;font-size:.95rem}
+.hrs dt{color:var(--mut)}
+.hrs dd{margin:0;font-weight:600;text-align:right}
